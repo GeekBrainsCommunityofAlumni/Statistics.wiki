@@ -14,6 +14,8 @@
 * **Error Response:**
   * **Code:** 400 <br/>
   * **Content:** `{errorMessage: "Bad Request"}`
+  * **Code:** 409 <br/>
+  * **Content:** `{errorMessage: "Person already exists"}`
 * **Simple Call:**
 ```javascript
     var newPerson = {name: "Navalniy"};
