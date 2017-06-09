@@ -15,7 +15,7 @@
   * **Content:** `{errorMessage: "User not found"}`
 * **Simple Call:**
 ```javascript
-    var personToDelete = {id=3};
+    var personToDelete = {id:3};
     var url = "/person/"+personToDelete.id;
     $.ajax({
       url: url,
