@@ -1,7 +1,7 @@
 **Show User**
 ---
 * **URL:**
-  /perosn
+  /person
 * **Method:**
   GET
 * **URL Params:**
