@@ -19,9 +19,8 @@
 * **Simple Call:**
 ```javascript
     var updatePerson = {id: 3, name: "Vasya"};
-    var url = "/person/"+updatePerson.id;
     $.ajax({
-      url: url,
+      url: "/person",
       type: "put",
       dataType: "json",
       data: updatePerson,
