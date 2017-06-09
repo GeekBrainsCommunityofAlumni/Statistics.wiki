@@ -1,4 +1,4 @@
-**Show User**
+**Show Person**
 ---
 * **URL:**
   /person
