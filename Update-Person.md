@@ -5,7 +5,7 @@
 * **Method:**
   PUT
 * **URL Params:**
-  * **Required:** `id=[integer]`
+  None
 * **Data Params:**
   * **Required:** `{id: 3, name: "Vasya"}`
 * **Success Response:**
