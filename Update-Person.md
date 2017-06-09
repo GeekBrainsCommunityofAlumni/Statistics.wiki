@@ -14,7 +14,6 @@
 * **Error Response:**
   * **Code:** 404 <br/>
     **Content:** `{errorMessage: "User not found"}`
-  OR
   * **Code:** 400 <br/>
     **Content:** `{errorMessage: "Bad Request"}`
 * **Simple Call:**
