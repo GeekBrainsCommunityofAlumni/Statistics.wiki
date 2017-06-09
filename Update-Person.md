@@ -1,13 +1,13 @@
 **Update Person**
 ---
 * **URL:**
-  /person/{id}
+  /person
 * **Method:**
   PUT
 * **URL Params:**
   * **Required:** `id=[integer]`
 * **Data Params:**
-  * **Required:** `{name: "Vasya"}`
+  * **Required:** `{id: 3, name: "Vasya"}`
 * **Success Response:**
   * **Code:**  200 <br/>
   * **Content:** `{id: 3, name: "Vasya", rank: 0}`
