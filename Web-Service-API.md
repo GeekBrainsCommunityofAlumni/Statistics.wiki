@@ -2,7 +2,7 @@
 ## Оглавление:
 1. [Описание](#Описание)
 1. [Методы API](#Методы-api)
-    * Person
+    * [Person](#Person)
     * Keyword
     * Site
 
