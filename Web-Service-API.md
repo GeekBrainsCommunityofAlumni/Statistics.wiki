@@ -3,8 +3,8 @@
 1. [Описание](#Описание)
 1. [Методы API](#Методы-api)
     * [Person](#person)
-    * Keyword
-    * Site
+    * [Keyword](#keyword)
+    * [Site](#site)
 
 
 ### Описание
