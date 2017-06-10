@@ -6,7 +6,7 @@
         * [Person](#person)
         * [Site](#site)
         * [Keyword](#keyword)
-    
+    * Получение статистики
 
 ### Описание
 {Описание}
