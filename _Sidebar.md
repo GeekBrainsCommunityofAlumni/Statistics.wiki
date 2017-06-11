@@ -15,3 +15,6 @@
 
 [[Delete Person]]
 
+# Sites
+
+[[Show Sites]]
