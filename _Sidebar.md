@@ -2,7 +2,7 @@
 
 [[Components]]
 
-[[Statement of work - website]]
+[[Statement of work (web site)]]
 
 [[Functional requirements]]
 
