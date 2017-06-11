@@ -44,5 +44,5 @@
 #### Получение статистики
 |Тип запроса/ссылка|Описание|
 |---|---|
-||Возвращает для сайта site_id и личности person_id количество упоминаний Rank|
-||Возвращает для сайта site_id, личности person_id и даты FoundDateTime количество новых страниц|
+|[[GET /stat/{site_id}/{person_id}|show-person-rank]]|Возвращает для сайта site_id и личности person_id количество упоминаний Rank|
+|[[GET /stat/{date}/{site_id}/{person_id}|show-new-pages]]|Возвращает для даты date, сайта site_id и личности person_id количество новых страниц|
