@@ -13,7 +13,8 @@
 
 
 ### Методы API
-#### Person
+#### Работа со справочниками
+##### Person
 |Тип запроса/ссылка|Описание|
 |---|---|
 |[[GET /person|show-persons]]| Выдает список всех пользователей|
@@ -22,7 +23,7 @@
 |[[PUT /person|update-person]]| Изменяет имя пользователя|
 |[[DELETE /person/{id}|delete-person]]| Удаляет пользователя|
 
-#### Site
+##### Site
 |Тип запроса/ссылка|Описание|
 |---|---|
 |[[GET /site|show-sites]]| Выдает список всех сайтов|
@@ -31,7 +32,7 @@
 |[[PUT /site|update-site]]| Изменяет адрес сайта|
 |[[DELETE /site/{id}|delete-site]]| Удаляет сайт|
 
-#### Keyword
+##### Keyword
 |Тип запроса/ссылка|Описание|
 |---|---|
 |[[GET /keyword/{person_id}/|show-keywords]]| Выдает список всех ключевых слов для пользователя с заданным person_id|
@@ -39,3 +40,5 @@
 |[[POST /keyword/{person_id}|add-keyword]]| Добавляет ключевое слово для пользователя с заданным person_id|
 |[[PUT /keyword/{person_id}|update-keyword]]| Изменяет ключевое слово для пользователя с заданным person_id|
 |[[DELETE /keyword/{person_id}/{id}|delete-keyword]]| Удаляет ключевое слово для пользователя с заданным person_id|
+
+#### Получение статистики
