@@ -16,7 +16,7 @@
 * **Simple Call:**
 ```javascript
     $.ajax({
-      url: "/person",
+      url: "/site",
       dataType: "json",
       type : "GET",
       success : function(r) {
