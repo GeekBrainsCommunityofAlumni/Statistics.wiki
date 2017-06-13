@@ -46,3 +46,4 @@
 |---|---|
 |[[GET /stat/{site_id}/{person_id}|show-person-rank]]|Возвращает для сайта site_id и личности person_id количество упоминаний Rank|
 |[[GET /stat/{date}/{site_id}/{person_id}|show-new-pages]]|Возвращает для даты date, сайта site_id и личности person_id количество новых страниц|
+|[[GET /stat/{site_id}}|show-all-site-stat]]|Возвращает для сайта site_id статистику по всем личностям количество упоминаний Rank за все даты|
