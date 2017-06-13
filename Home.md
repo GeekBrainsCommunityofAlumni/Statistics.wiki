@@ -10,7 +10,7 @@
 
    2.2. Admin web interface
 
-3. Croaker
+3. Crawler
 4. Android user app
 5. PC admin app
 6. Database
