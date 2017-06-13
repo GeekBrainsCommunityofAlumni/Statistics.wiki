@@ -36,14 +36,15 @@
 |Тип запроса/ссылка|Описание|
 |---|---|
 |[[GET /keyword/{person_id}/|show-keywords]]| Выдает список всех ключевых слов для пользователя с заданным person_id|
-|[[GET /keyword/{person_id}/{id}|show-keyword]]| Выдает id ключевого слова для пользователя с заданным person_id|
+|[[GET /keyword/{person_id; id}|show-keyword]]| Выдает id ключевого слова для пользователя с заданным person_id|
 |[[POST /keyword/{person_id}|add-keyword]]| Добавляет ключевое слово для пользователя с заданным person_id|
 |[[PUT /keyword/{person_id}|update-keyword]]| Изменяет ключевое слово для пользователя с заданным person_id|
-|[[DELETE /keyword/{person_id}/{id}|delete-keyword]]| Удаляет ключевое слово для пользователя с заданным person_id|
+|[[DELETE /keyword/{person_id; id}|delete-keyword]]| Удаляет ключевое слово для пользователя с заданным person_id|
 
 #### Получение статистики
 |Тип запроса/ссылка|Описание|
 |---|---|
 |[[GET /stat/{site_id}}|show-all-site-stat]]|Возвращает для сайта site_id статистику по всем личностям количество упоминаний Rank за все даты|
-|[[GET /stat/{site_id}/{person_id}|show-person-rank]]|Возвращает для сайта site_id и личности person_id количество упоминаний Rank|
-|[[GET /stat/{site_id}/{person_id}/{date}|show-new-pages]]|Возвращает для даты date, сайта site_id и личности person_id количество новых страниц|
+|[[GET /stat/{site_id; person_id}|show-person-rank]]|Возвращает для сайта site_id и личности person_id количество упоминаний Rank|
+|[[GET /stat/{site_id; person_id; date_from; date_to}|show-new-pages]]|Возвращает для сайта site_id, личности person_id, даты с date_from и даты по date_to количество новых страниц|
+|[[GET /stat/{site_id; person_id; date}|show-new-pages]]|Возвращает для сайта site_id, личности person_id и даты date количество новых страниц|
