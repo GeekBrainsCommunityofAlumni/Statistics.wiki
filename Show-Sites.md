@@ -12,7 +12,8 @@
   * **Code:**  200 <br/>
   * **Content:** `[{id: 1, name: "lenta.ru"}, {id=2, name="meduza.io"}]`
 * **Error Response:**
-  Coming soon!
+  * **Code:** 404 <br/>
+  * **Content:** `{errorMessage: "Sites not found"}`
 * **Simple Call:**
 ```javascript
     $.ajax({
