@@ -12,7 +12,8 @@
   * **Code:**  200 <br/>
   * **Content:** `[{id: 1, name: "Putin", rank: 100500}, {id=2, name="Medevedev",rank: 10000}]`
 * **Error Response:**
-  Coming soon!
+  * **Code:** 404 <br/>
+  * **Content:** `{errorMessage: "Persons not found"}`
 * **Simple Call:**
 ```javascript
     $.ajax({
