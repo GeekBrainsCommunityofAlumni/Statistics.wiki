@@ -7,10 +7,10 @@
 * **URL Params:**
   None
 * **Data Params:**
-  * **Requred:** `{person_id: 1}`
+  * **Requred:** `{personId: 1, name: "Путиного"}`
 * **Success Response:**
   * **Code:**  200 <br/>
-  * **Content:** `{id: 3, person_id: 1, name: "Путиного"}`
+  * **Content:** `{id: 3, personId: 1, name: "Путиного"}`
 * **Error Response:**
   * **Code:** 400 <br/>
   * **Content:** `{errorMessage: "Bad Request"}`
@@ -18,7 +18,7 @@
   * **Content:** `{errorMessage: "Keyword already exists"}`
 * **Simple Call:**
 ```javascript
-    var newPerson = {name: "Путиного"};
+    var newKeyword = {personId: 1, name: "Путиного"};
     $.ajax({
       url: "/keyword",
       type: "post",
