@@ -1,4 +1,4 @@
-**Show new pages**
+**Show new pages one date**
 ---
 * **URL:**
   /stat/{site_id}/{person_id}/{date}
