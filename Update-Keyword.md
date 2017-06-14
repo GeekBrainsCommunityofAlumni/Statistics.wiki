@@ -1,16 +1,16 @@
 **Update Keyword**
 ---
 * **URL:**
-  /Keyword
+  /keyword
 * **Method:**
   PUT
 * **URL Params:**
   None
 * **Data Params:**
-  * **Requred:** `person_id=[integer]`
+  * **Requred:** `{id: 1, name: "Путину"}`
 * **Success Response:**
   * **Code:**  200 <br/>
-  * **Content:** `{id: 1, name: "Путину"}`
+  * **Content:** `{id: 1, personId: 1, name: "Путину"}`
 * **Error Response:**
   * **Code:** 404 <br/>
     **Content:** `{errorMessage: "Keyword not found"}`
