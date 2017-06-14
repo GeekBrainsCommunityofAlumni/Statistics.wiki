@@ -1,7 +1,7 @@
 **Show Keywords**
 ---
 * **URL:**
-  /Keyword
+  /keyword
 * **Method:**
   GET
 * **URL Params:**
@@ -10,7 +10,7 @@
   None
 * **Success Response:**
   * **Code:**  200 <br/>
-  * **Content:** `[{id: 1, person_id:1, name: "Путину"}, {id=2, person_id:1, name="Путиным"}]`
+  * **Content:** `[{id: 1, personId: 1, name: "Путину"}, {id: 2, personId: 1, name: "Путиным"}]`
 * **Error Response:**
   * **Code:** 400 <br/>
   * **Content:** `{errorMessage: "Bad Request"}`
