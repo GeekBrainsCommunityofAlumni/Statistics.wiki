@@ -18,7 +18,7 @@
     **Content:** `{errorMessage: "Bad Request"}`
 * **Simple Call:**
 ```javascript
-    var updatePerson = {id: 3, name: "slon.ru"};
+    var updateSite = {id: 3, name: "slon.ru"};
     $.ajax({
       url: "/site",
       type: "put",
