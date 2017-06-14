@@ -15,7 +15,7 @@
   * **Content:** `{errorMessage: "Site not found"}`
 * **Simple Call:**
 ```javascript
-    var personToDelete = {id:3};
+    var siteToDelete = {id: 3};
     var url = "/site/"+siteToDelete.id;
     $.ajax({
       url: url,
