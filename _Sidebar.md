@@ -35,3 +35,9 @@
 [[Show Sites]]
 
 [[Show Site]]
+
+[[Add Site]]
+
+[[Update Site]]
+
+[[Delete Site]]
