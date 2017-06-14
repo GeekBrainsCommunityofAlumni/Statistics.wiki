@@ -37,10 +37,10 @@
 |Тип запроса/ссылка|Описание|
 |---|---|
 |[[GET /keyword/{person_id}/|show-keywords]]| Выдает список всех ключевых слов для пользователя с заданным person_id|
-|[[GET /keyword/{person_id; id}|show-keyword]]| Выдает id ключевого слова для пользователя с заданным person_id|
+|[[GET /keyword/{id}|show-keyword]]| Выдает ключевое слова с заданным id|
 |[[POST /keyword/{person_id}|add-keyword]]| Добавляет ключевое слово для пользователя с заданным person_id|
-|[[PUT /keyword/{person_id}|update-keyword]]| Изменяет ключевое слово для пользователя с заданным person_id|
-|[[DELETE /keyword/{person_id; id}|delete-keyword]]| Удаляет ключевое слово для пользователя с заданным person_id|
+|[[PUT /keyword/{id}|update-keyword]]| Изменяет ключевое слово|
+|[[DELETE /keyword/{id}|delete-keyword]]| Удаляет ключевое слово|
 
 #### Получение статистики
 |Тип запроса/ссылка|Описание|
