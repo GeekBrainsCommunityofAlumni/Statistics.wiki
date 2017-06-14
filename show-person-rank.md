@@ -1,4 +1,4 @@
-**Show all site stat**
+**show person rank**
 ---
 * **URL:**
   /stat/{site_id}/{person_id}
