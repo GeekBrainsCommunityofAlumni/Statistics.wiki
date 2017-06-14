@@ -33,3 +33,5 @@
 # Sites
 
 [[Show Sites]]
+
+[[Show Site]]
