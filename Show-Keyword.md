@@ -10,7 +10,7 @@
   None
 * **Success Response:**
   * **Code:**  200 <br/>
-  * **Content:** `{id: 1, person_id: 1, keyword: "Путину"}`
+  * **Content:** `{id: 1, personId: 1, keyword: "Путину"}`
 * **Error Response:**
   * **Code:** 404 <br/>
   * **Content:** `{errorMessage: "Keyword not found"}`
