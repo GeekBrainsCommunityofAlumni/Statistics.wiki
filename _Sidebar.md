@@ -41,3 +41,15 @@
 [[Update Site]]
 
 [[Delete Site]]
+
+# Keywords
+
+[[Show Keywords]]
+
+[[Show Keyword]]
+
+[[Add Keyword]]
+
+[[Update Keyword]]
+
+[[Delete Keyword]]
