@@ -7,7 +7,7 @@
 * **URL Params:**
   None
 * **Data Params:**
-  * **Required:** `{id: 1, name: "Путину"}`
+  * **Requred:** `person_id=[integer]`
 * **Success Response:**
   * **Code:**  200 <br/>
   * **Content:** `{id: 1, name: "Путину"}`
