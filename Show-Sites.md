@@ -10,7 +10,7 @@
   None
 * **Success Response:**
   * **Code:**  200 <br/>
-  * **Content:** `[{id: 1, name: "lenta.ru"}, {id=2, name="meduza.io"}]`
+  * **Content:** `[{id: 1, name: "lenta.ru"}, {id: 2, name: "meduza.io"}]`
 * **Error Response:**
   * **Code:** 400 <br/>
   * **Content:** `{errorMessage: "Bad Request"}`
