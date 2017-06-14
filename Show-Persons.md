@@ -10,7 +10,7 @@
   None
 * **Success Response:**
   * **Code:**  200 <br/>
-  * **Content:** `[{id: 1, name: "Putin"}, {id=2, name="Medevedev"}]`
+  * **Content:** `[{id: 1, name: "Putin"}, {id: 2, name: "Medevedev"}]`
 * **Error Response:**
   * **Code:** 400 <br/>
   * **Content:** `{errorMessage: "Bad Request"}`
