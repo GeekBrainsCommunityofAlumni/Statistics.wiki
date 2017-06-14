@@ -18,7 +18,7 @@
   * **Content:** `{errorMessage: "Site already exists"}`
 * **Simple Call:**
 ```javascript
-    var newPerson = {name: "slon.ru"};
+    var newSite = {name: "slon.ru"};
     $.ajax({
       url: "/site",
       type: "post",
