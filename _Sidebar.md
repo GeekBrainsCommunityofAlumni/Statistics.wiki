@@ -1,3 +1,9 @@
+# Overview
+
+[[Home]]
+
+[[Documentation]]
+
 # Documentation
 
 [[Components]]
@@ -12,11 +18,6 @@
 
 [[Prototypes]]
 
-# Overview
-
-[[Home]]
-
-[[Web Service API]]
 
 # Persons
 
