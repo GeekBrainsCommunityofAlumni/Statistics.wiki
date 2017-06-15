@@ -13,8 +13,10 @@ A. Documentation
 
 B. Components realization
 1. [[Web-Service-API]]
-2. +[[Interface]]
+2. [[Interface]]
+
    2.1. User web interface
+
    2.2. Admin web interface
 3. [[Crawler]]
 4. [[Android user app]]
