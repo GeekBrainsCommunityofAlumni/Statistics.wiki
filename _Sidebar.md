@@ -16,9 +16,15 @@
 
 [[Prototypes]]
 # Components realization
+
 [[Web-Service-API]]
+
 [[Interface]]
+
 [[Crawler]]
+
 [[Android user app]]
+
 [[PC admin app]]
+
 [[Database]]
