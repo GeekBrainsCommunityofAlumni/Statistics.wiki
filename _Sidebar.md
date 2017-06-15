@@ -2,8 +2,6 @@
 
 [[Home]]
 
-[[Documentation]]
-
 # Documentation
 
 [[Components]]
