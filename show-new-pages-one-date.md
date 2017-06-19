@@ -12,10 +12,6 @@
   * **Code:**  200 <br/>
   * **Content:** `[
     {
-        "id": {
-            "personid": 1,
-            "pageid": 1
-        },
         "rank": 10,
         "page": {
             "id": 1,
