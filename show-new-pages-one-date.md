@@ -10,14 +10,36 @@
   None
 * **Success Response:**
   * **Code:**  200 <br/>
-  * **Content:** `{site_id: 1, person_id: 1, date: 11.11.2011, rank: 100500}`
+  * **Content:** `[
+    {
+        "id": {
+            "personid": 1,
+            "pageid": 1
+        },
+        "rank": 10,
+        "page": {
+            "id": 1,
+            "founddatetime": "2017-06-15",
+            "lastscandate": null,
+            "url": "http://lenta.ru/news/putin",
+            "site": {
+                "id": 1,
+                "name": "lenta.ru"
+            }
+        },
+        "person": {
+            "id": 1,
+            "name": "Putin"
+        }
+    }
+]`
 * **Error Response:**
   * **Code:** 404 <br/>
   * **Content:** `{errorMessage: "Statistics not found"}`
 * **Simple Call:**
 ```javascript
     $.ajax({
-      url: "/stat/1/1/20111111/",
+      url: "/stat/1/1/2017-06-15/",
       dataType: "json",
       type : "GET",
       success : function(r) {
