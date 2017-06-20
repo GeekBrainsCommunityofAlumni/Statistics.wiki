@@ -1,7 +1,7 @@
 **Show keyword**
 ---
 * **URL:**
-  /keyword/{id}
+  /keyword/{person_id}
 * **Method:**
   GET
 * **URL Params:**
