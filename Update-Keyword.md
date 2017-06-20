@@ -10,7 +10,14 @@
   * **Requred:** `{id: 1, name: "Путину"}`
 * **Success Response:**
   * **Code:**  200 <br/>
-  * **Content:** `{id: 1, personId: 1, name: "Путину"}`
+  * **Content:** `{
+        "id": 1,
+        "name": "Путину",
+        "person": {
+            "id": 3,
+            "name": "Путин"
+        }
+    }`
 * **Error Response:**
   * **Code:** 404 <br/>
     **Content:** `{errorMessage: "Keyword not found"}`
