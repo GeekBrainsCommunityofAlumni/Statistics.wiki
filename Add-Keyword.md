@@ -5,7 +5,7 @@
 * **Method:**
   POST
 * **URL Params:**
-  * **Requred:** `{personId: 1, name: "Путиного"}`
+  * **Requred:** personId=[integer]
 * **Data Params:**
   * **Requred:** `{personId: 1, name: "Путиного"}`
 * **Success Response:**
