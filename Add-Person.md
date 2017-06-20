@@ -10,7 +10,7 @@
   * **Requred:** `{name: "Navalniy"}`
 * **Success Response:**
   * **Code:**  200 <br/>
-  * **Content:** `{id: 3, name: "Navalniy", rank: 0}`
+  * **Content:** `{id: 3, name: "Navalniy"}`
 * **Error Response:**
   * **Code:** 400 <br/>
   * **Content:** `{errorMessage: "Bad Request"}`
