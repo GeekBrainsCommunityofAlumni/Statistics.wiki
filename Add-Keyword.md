@@ -23,8 +23,6 @@
   * **Content:** `{errorMessage: "Bad Request"}`
   * **Code:** 404 <br/>
   * **Content:** `{errorMessage: "Person not found"}`
-  * **Code:** 409 <br/>
-  * **Content:** `{errorMessage: "Keyword already exists"}`
 * **Simple Call:**
 ```javascript
     var newKeyword = {personId: 1, name: "Путина"};
