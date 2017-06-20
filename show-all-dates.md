@@ -35,7 +35,7 @@
 * **Simple Call:**
 ```javascript
     $.ajax({
-      url: "/stat/1/1/20111111/20121212",
+      url: "/stat/1/1/2017-06-11/2017-06-16",
       dataType: "json",
       type : "GET",
       success : function(r) {
