@@ -10,7 +10,8 @@
   None
 * **Success Response:**
   * **Code:**  200 <br/>
-  * **Content:** `[
+  * **Content:** `
+[
     {
         "rank": 10,
         "page": {
@@ -28,7 +29,8 @@
             "name": "Putin123"
         }
     }
-]`
+]
+`
 * **Error Response:**
   * **Code:** 404 <br/>
   * **Content:** `{errorMessage: "Statistics not found"}`
