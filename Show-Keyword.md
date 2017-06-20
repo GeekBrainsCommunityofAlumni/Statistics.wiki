@@ -10,7 +10,24 @@
   None
 * **Success Response:**
   * **Code:**  200 <br/>
-  * **Content:** `{id: 1, personId: 1, keyword: "Путину"}`
+  * **Content:** `[
+    {
+        "id": 3,
+        "name": "Навального",
+        "person": {
+            "id": 3,
+            "name": "Навальный"
+        }
+    },
+    {
+        "id": 4,
+        "name": "Навальному",
+        "person": {
+            "id": 3,
+            "name": "Навальный"
+        }
+    }
+]`
 * **Error Response:**
   * **Code:** 404 <br/>
   * **Content:** `{errorMessage: "Keyword not found"}`
