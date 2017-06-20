@@ -10,7 +10,7 @@
   None
 * **Success Response:**
   * **Code:**  200 <br/>
-  * **Content:** `{id: 1, name: "Putin", rank: 100500}`
+  * **Content:** `{id: 1, name: "Putin"}`
 * **Error Response:**
   * **Code:** 404 <br/>
   * **Content:** `{errorMessage: "User not found"}`
