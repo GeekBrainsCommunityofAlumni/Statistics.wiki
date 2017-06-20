@@ -37,7 +37,7 @@
 |Тип запроса/ссылка|Описание|
 |---|---|
 |[[GET /keyword|show-keywords]]| Выдает список всех ключевых слов|
-|[[GET /keyword/{person_id}/|show-keywords]]| Выдает список всех ключевых слов для пользователя с заданным person_id|
+|[[GET /keyword/{person_id}/|show-keyword]]| Выдает список всех ключевых слов для пользователя с заданным person_id|
 |[[POST /keyword/{person_id}|add-keyword]]| Добавляет ключевое слово для пользователя с заданным person_id|
 |[[PUT /keyword|update-keyword]]| Изменяет ключевое слово|
 |[[DELETE /keyword/{id}|delete-keyword]]| Удаляет ключевое слово|
