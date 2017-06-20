@@ -10,7 +10,25 @@
   None
 * **Success Response:**
   * **Code:**  200 <br/>
-  * **Content:** `{site_id: 1, person_id: 1, rank: 100500}`
+  * **Content:** `[
+    {
+        "rank": 10,
+        "page": {
+            "id": 1,
+            "founddatetime": "2017-06-15",
+            "lastscandate": null,
+            "url": "http://lenta.ru/news/putin",
+            "site": {
+                "id": 1,
+                "name": "lenta.ru"
+            }
+        },
+        "person": {
+            "id": 1,
+            "name": "Putin123"
+        }
+    }
+]`
 * **Error Response:**
   * **Code:** 404 <br/>
   * **Content:** `{errorMessage: "Statistics not found"}`
