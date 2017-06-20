@@ -5,7 +5,7 @@
 * **Method:**
   GET
 * **URL Params:**
-  * **Required:** `id=[integer]`
+  * **Required:** `person_id=[integer]`
 * **Data Params:**
   None
 * **Success Response:**
