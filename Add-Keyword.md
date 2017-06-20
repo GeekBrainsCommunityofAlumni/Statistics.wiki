@@ -1,11 +1,11 @@
 **Add Keyword**
 ---
 * **URL:**
-  /keyword
+  /keyword/{personId}
 * **Method:**
   POST
 * **URL Params:**
-  None
+  * **Requred:** `{personId: 1, name: "Путиного"}`
 * **Data Params:**
   * **Requred:** `{personId: 1, name: "Путиного"}`
 * **Success Response:**
