@@ -10,7 +10,7 @@
   * **Required:** `{id: 3, name: "Vasya"}`
 * **Success Response:**
   * **Code:**  200 <br/>
-  * **Content:** `{id: 3, name: "Vasya", rank: 0}`
+  * **Content:** `{id: 3, name: "Vasya"}`
 * **Error Response:**
   * **Code:** 404 <br/>
     **Content:** `{errorMessage: "User not found"}`
