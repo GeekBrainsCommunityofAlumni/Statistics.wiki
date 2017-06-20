@@ -25,9 +25,9 @@
   * **Content:** `{errorMessage: "Person not found"}`
 * **Simple Call:**
 ```javascript
-    var newKeyword = {personId: 1, name: "Путина"};
+    var newKeyword = {"name": "Путина"};
     $.ajax({
-      url: "/keyword",
+      url: "/keyword/"+personId,
       type: "post",
       dataType: "json",
       data: newPerson,
