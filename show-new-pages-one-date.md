@@ -5,7 +5,7 @@
 * **Method:**
   GET
 * **URL Params:**
-  * **Required:** `site_id=[integer], person_id=[integer], date=[data]`
+  * **Required:** `site_id=[integer], person_id=[integer], date=[yyyy-MM-dd]`
 * **Data Params:**
   None
 * **Success Response:**
