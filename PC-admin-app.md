@@ -14,6 +14,7 @@
 
 [![Alt text](https://img.youtube.com/vi/AnekNWuO6sk/0.jpg)](https://www.youtube.com/watch?v=AnekNWuO6sk)
 
-Скачать в формате .jar (Для запуска потребуется установленная Java Runtime Environment 8)
-Скачать установочный файл в формате .exe (Включает Java Runtime Environment 8)
+***
+* [Скачать](https://1drv.ms/u/s!Aolx-g9hc4VolWlQvH3jHiw6OYmg) в формате .jar (Для запуска потребуется установленная Java Runtime Environment 8)
+* [Скачать]() установочный файл в формате .exe (Включает Java Runtime Environment 8)
 
